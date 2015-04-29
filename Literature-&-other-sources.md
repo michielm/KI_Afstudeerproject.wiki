@@ -14,7 +14,7 @@ https://www.cs.princeton.edu/~blei/papers/BleiNgJordan2003.pdf
 **Automatic Prediction of Text Aesthetics and Interestingness**  
 <http://www.aclweb.org/anthology/C14-1086>
 
-### Helpfull links
+### Helpfull Links
 
 **Topic modeling with Gensim Python**  
 <http://radimrehurek.com/topic_modeling_tutorial/2%20-%20Topic%20Modeling.html>
