@@ -1,7 +1,7 @@
 ### Week 18
 Wednesday 29-04-2015:
-- Set up Python with Gensim(I encountered some problems with the Gensim library)
-- Run through tutorials to be able to work with Gensim
+- Set up Python with Gensim(I encountered some problems with the Gensim library).
+- Run through tutorials to familiarize myself with the Gensim library.
 
 Friday 01-05-2015:  
 
