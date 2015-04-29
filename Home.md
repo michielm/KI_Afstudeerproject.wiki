@@ -1,1 +1,1 @@
-Welcome to the KI_Afstudeerproject wiki!
+Welcome to the KI Afstudeerproject wiki!
