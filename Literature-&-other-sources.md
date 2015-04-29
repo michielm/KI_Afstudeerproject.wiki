@@ -1,3 +1,4 @@
+### Literature
 **AnInformationTheoreticApproachtoQuantifying TextInterestingness**  
 <http://www.cs.cmu.edu/~apparikh/nips2014ml-nlp/camera-ready/derezinski_rohanimanesh_mlnlp2014.pdf>
 
@@ -13,5 +14,8 @@ https://www.cs.princeton.edu/~blei/papers/BleiNgJordan2003.pdf
 **Automatic Prediction of Text Aesthetics and Interestingness**  
 <http://www.aclweb.org/anthology/C14-1086>
 
+### Helpfull links
 
+**Topic modeling with Gensim Python**  
+<http://radimrehurek.com/topic_modeling_tutorial/2%20-%20Topic%20Modeling.html>
 
